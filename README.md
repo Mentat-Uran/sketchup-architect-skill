@@ -1,5 +1,11 @@
 # SketchUp Architect
 
+> **SketchUp Architect** is a Codex Skill for precedent-led architectural design reasoning and editable **SketchUp Desktop** modeling via the main-thread Ruby API, paired with Python/Ruby offline checks and protected revision scripts.
+>
+> - **Design-First & Evidence-Aware:** Derives programs, area ledgers, spatial/structural concepts, and documented precedent studies before modeling, while strictly separating offline static checks from native SketchUp geometry, visual QA, and `.skp` export verification.
+> - **Docs & Demo:** Chinese primary guide below · English overview in [README.en.md](README.en.md) · Full specification in [USAGE.md](USAGE.md) · Demo: [塘间里 · 空间漫游](https://tangjianli-space.fxc060816.chatgpt.site).
+> - **Scope Boundary:** Built for conceptual architectural design and editable modeling workflows; does not replace structural engineering, accessibility, fire, planning, or local legal compliance review.
+
 一个面向 Codex 智能体的建筑设计 skill：支持真实建筑案例研究、设计推理，以及可编辑的 SketchUp Desktop 建模。
 
 本仓库以中文 README 为主；英文说明见 [README.en.md](README.en.md)，完整使用规范见 [USAGE.md](USAGE.md)。
